@@ -1,1 +1,1 @@
-![](https://github.com/ngonzalezs/Buscaminas-Base-1920-GitHub/blob/master/Imagenes%20Buscaminas/fondoInicio.png)
+![](https://github.com/ngonzalezs/Proyecto-Desarrollo-de-Interfaces/blob/master/Imagenes/fondoInicio.jpg)
